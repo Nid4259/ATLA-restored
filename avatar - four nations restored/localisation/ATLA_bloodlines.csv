@@ -99,8 +99,17 @@ salai_bloodline_desc;Avatar Salai was the Avatar preceeding Szeto. He was rememb
 szeto_bloodline;Blood of Szeto;;;;;;;;;;x
 szeto_bloodline_desc;Avatar Szeto was the Avatar succeeding Salai. Szeto helped the Fire Nation through a period of great crisis with economic and political reforms. His wisdom was respected by all nations, although some saw his focus on the Fire Nation as favouritism.;;;;;;;;;;x
 
-generic_avatar_bloodline;Blood of Avatar [This.Founder.GetFirstName];;;;;;;;;;x
-generic_avatar_bloodline_desc;Avatar [This.Founder.GetFirstName] was the Avatar, master of the four elements, and boundary between the spirit and material world.;;;;;;;;;;x
+bloodline_avatar_1;Blood of Avatar [Root.Founder.GetFirstName];;;;;;;;;;x
+bloodline_avatar_1_desc;[Root.Founder.GetFirstName] was the Avatar, master of the four elements and bridge between the spirit and material worlds. Soldiers rallied to [Root.Founder.GetHerHis] cause without hesitation, and [Root.Founder.GetHerHis] descendants inspire the same devotion in those who fight beside them.;;;;;;;;;;x
+
+bloodline_avatar_2;Blood of Avatar [Root.Founder.GetFirstName];;;;;;;;;;x
+bloodline_avatar_2_desc;[Root.Founder.GetFirstName] was the Avatar, master of the four elements and bridge between the spirit and material worlds. [Root.Founder.GetSheHeCap] walked out of battles that should have been fatal, and [Root.Founder.GetHerHis] descendants share that stubborn luck.;;;;;;;;;;x
+
+bloodline_avatar_3;Blood of Avatar [Root.Founder.GetFirstName];;;;;;;;;;x
+bloodline_avatar_3_desc;[Root.Founder.GetFirstName] was the Avatar, master of the four elements and bridge between the spirit and material worlds. Discipline and relentless training shaped [Root.Founder.GetHerHim], and [Root.Founder.GetHerHis] descendants inherit a talent for drilling armies into order.;;;;;;;;;;x
+
+bloodline_avatar_4;Blood of Avatar [Root.Founder.GetFirstName];;;;;;;;;;x
+bloodline_avatar_4_desc;[Root.Founder.GetFirstName] was the Avatar, master of the four elements and bridge between the spirit and material worlds. [Root.Founder.GetSheHeCap] sought wisdom as much as strength, and [Root.Founder.GetHerHis] descendants are drawn to philosophy and contemplation.;;;;;;;;;;x
 
 avatar_killer_bloodline;Sin-Smeared Blood of [This.Founder.GetTitledFirstNameWithNick];;;;;;;;;;x
 avatar_killer_bloodline_desc;The death of the Avatar at the hands of [This.Founder.GetTitledFirstName] has left a permanent stain on [This.Founder.GetHisHer] dynasty. While those who opposed the Avatar are pleased, the rest of the world recoils in horror and hatred in equal measure.;;;;;;;;;;x
